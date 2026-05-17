@@ -38,7 +38,7 @@ async def text_combo(message: Message, state: FSMContext):
 
     if not looks_like_combo_attempt(text):
         await message.answer(
-            "Я жду что-то вроде «огонь + вода». Удобнее тыкать кнопки 👇"
+            "Я жду что-то вроде «огонь + вода»"
         )
         await open_lab(message, state, u.id)
         return
